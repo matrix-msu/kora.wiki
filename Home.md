@@ -2,7 +2,5 @@
 
 ### Documentation:
 
-Tech Doc
-
-API Doc
+Coming soon...
 
