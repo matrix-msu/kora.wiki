@@ -1,4 +1,4 @@
-# Welcome to the Kora3 wiki!
+# Welcome to the Kora wiki!
 
 ### Documentation:
 
